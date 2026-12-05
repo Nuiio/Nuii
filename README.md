@@ -51,11 +51,11 @@ I also enjoy exploring Android, cross-platform development, and Linux.
 <!--START_SECTION:waka-->
 
 ```txt
-Dart           38 mins               ███████▒░░░░░░░░░░░░░░░░░   29.11 %
-Other          36 mins               ███████░░░░░░░░░░░░░░░░░░   27.74 %
-YAML           23 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.94 %
-Python         20 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.50 %
-Markdown       7 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.98 %
+Dart           38 mins               ██████▒░░░░░░░░░░░░░░░░░░   25.09 %
+Other          36 mins               ██████░░░░░░░░░░░░░░░░░░░   23.91 %
+YAML           23 mins               ████░░░░░░░░░░░░░░░░░░░░░   15.46 %
+JavaScript     21 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.80 %
+Python         20 mins               ███▒░░░░░░░░░░░░░░░░░░░░░   13.36 %
 ```
 
 <!--END_SECTION:waka-->
