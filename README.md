@@ -51,11 +51,9 @@ I also enjoy exploring Android, cross-platform development, and Linux.
 <!--START_SECTION:waka-->
 
 ```txt
-Java             3 hrs 16 mins         ████████████░░░░░░░░░░░░░   48.19 %
-Markdown         1 hr 37 mins          ██████░░░░░░░░░░░░░░░░░░░   23.85 %
-Other            1 hr 31 mins          █████▓░░░░░░░░░░░░░░░░░░░   22.38 %
-Groovy           17 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 %
-JSON             2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.73 %
+Other      4 hrs 39 mins         █████████████████████░░░░   84.12 %
+JSON       50 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   15.19 %
+Markdown   2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.69 %
 ```
 
 <!--END_SECTION:waka-->
