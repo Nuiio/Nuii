@@ -51,9 +51,10 @@ I also enjoy exploring Android, cross-platform development, and Linux.
 <!--START_SECTION:waka-->
 
 ```txt
-Other      4 hrs 21 mins         ████████████████████▓░░░░   83.23 %
-JSON       50 mins               ████░░░░░░░░░░░░░░░░░░░░░   16.04 %
-Markdown   2 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.73 %
+Java             1 hr 27 mins          █████████████████▒░░░░░░░   68.93 %
+Other            39 mins               ███████▓░░░░░░░░░░░░░░░░░   30.87 %
+GitIgnore file   0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 %
+Markdown         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
 ```
 
 <!--END_SECTION:waka-->
