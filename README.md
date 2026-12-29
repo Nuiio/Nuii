@@ -51,10 +51,7 @@ I also enjoy exploring Android, cross-platform development, and Linux.
 <!--START_SECTION:waka-->
 
 ```txt
-Java           0 secs                ███████████████████████░░   91.87 %
-Markdown       0 secs                █▒░░░░░░░░░░░░░░░░░░░░░░░   05.93 %
-Gradle         0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.13 %
-Shell Script   0 secs                ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.07 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
