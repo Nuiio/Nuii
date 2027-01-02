@@ -51,11 +51,11 @@ I also enjoy exploring Android, cross-platform development, and Linux.
 <!--START_SECTION:waka-->
 
 ```txt
-Java           1 hr 19 mins          █████▓░░░░░░░░░░░░░░░░░░░   23.02 %
-Python         1 hr 8 mins           █████░░░░░░░░░░░░░░░░░░░░   19.98 %
-Other          1 hr 7 mins           █████░░░░░░░░░░░░░░░░░░░░   19.60 %
-mcfunction     39 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.61 %
-Groovy         39 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.58 %
+Java           1 hr 54 mins          ██████▒░░░░░░░░░░░░░░░░░░   25.24 %
+Other          1 hr 46 mins          █████▓░░░░░░░░░░░░░░░░░░░   23.33 %
+Python         1 hr 20 mins          ████▒░░░░░░░░░░░░░░░░░░░░   17.73 %
+Markdown       53 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.84 %
+Groovy         42 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.34 %
 ```
 
 <!--END_SECTION:waka-->
